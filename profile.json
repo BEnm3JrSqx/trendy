@@ -2,7 +2,6 @@
   "code": 200,
   "message": "success",
   "data": {
-    "tre": "https://www.example.com",
     "privacylink": "https://www.privacypolicies.com/live/a1f3addd-63c8-4ce3-b9f1-7250e98c213d"
   }
 }
